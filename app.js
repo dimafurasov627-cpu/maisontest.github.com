@@ -1,0 +1,1 @@
+function searchCity(){const c=document.getElementById('search').value;alert('Поиск: '+c)} function bookNow(){document.getElementById('msg').innerText='Заявка на бронирование отправлена (демо)';}
